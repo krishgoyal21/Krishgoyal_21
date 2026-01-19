@@ -30,6 +30,15 @@
 
 ---
 
+## 📌 Projects Portfolio
+
+🔗 **All my projects (AI, Full-Stack, Hackathons & Experiments) are available here:**  
+👉 **https://github.com/krishgoyal21?tab=repositories**
+
+> Each repository includes source code, documentation, and implementation details.
+
+---
+
 ## 🏆 Hackathon Strengths
 
 ✅ Fast ideation → working prototype  
@@ -108,14 +117,3 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishgoyal21&theme=github-dark-blue" />
 </p>
 
----
-
-⚡ **Fun Fact:** I turn hackathon ideas into deployable AI products 😄  
-⭐ *Open to hackathons, internships, startup collaborations & AI challenges*
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishgoyal21" />
-</p>
-
----
-
-⭐ *Always open to exciting AI, startup, and hackathon collaborations*
